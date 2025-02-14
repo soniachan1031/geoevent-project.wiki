@@ -1,4 +1,4 @@
-Welcome to the geoevent-project wiki!
+## More About this Project
 
 # What types of version control used in this project? 
 Our project is using Git along with GitHub as our primary version control system to manage code changes and collaborate effectively. Git is a distributed version control system that enables efficient collaboration among team members.
